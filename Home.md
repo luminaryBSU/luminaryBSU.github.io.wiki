@@ -4,5 +4,5 @@ This is a page where staff, students, and interns can put information about the 
 
 * [[Tools]]
 * [[Tests]]
-* Resources
+* [[Resources]]
 * Reports
